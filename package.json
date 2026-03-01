@@ -1,0 +1,22 @@
+{
+  "name": "resonance",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces run build",
+    "build:api": "yarn workspace @resonance/api build",
+    "build:docs": "yarn workspace @resonance/docs build",
+    "build:website": "yarn workspace @resonance/website build",
+    "dev": "yarn workspaces run dev",
+    "dev:api": "yarn workspace @resonance/api dev",
+    "dev:docs": "yarn workspace @resonance/docs dev",
+    "dev:website": "yarn workspace @resonance/website dev",
+    "lint": "yarn workspaces run lint",
+    "lint:api": "yarn workspace @resonance/api lint",
+    "lint:docs": "yarn workspace @resonance/docs lint",
+    "lint:website": "yarn workspace @resonance/website lint"
+  }
+}

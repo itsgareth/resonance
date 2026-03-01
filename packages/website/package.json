@@ -1,0 +1,10 @@
+{
+  "name": "@resonance/website",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "echo '@resonance/website build'",
+    "dev": "echo '@resonance/website dev'",
+    "lint": "echo '@resonance/website lint'"
+  }
+}

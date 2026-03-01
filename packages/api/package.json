@@ -1,0 +1,10 @@
+{
+  "name": "@resonance/api",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "echo '@resonance/api build'",
+    "dev": "echo '@resonance/api dev'",
+    "lint": "echo '@resonance/api lint'"
+  }
+}
