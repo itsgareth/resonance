@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "license": "UNLICENSED",
   "scripts": {
-    "build": "echo '@resonance/api build'",
-    "dev": "echo '@resonance/api dev'",
-    "lint": "echo '@resonance/api lint'"
+    "build": "go build -o bin/api .",
+    "dev": "go run .",
+    "lint": "go fmt . && go vet ."
   }
 }
